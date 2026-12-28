@@ -1,27 +1,28 @@
-![Ruwin-BANNER](https://images-ext-1.discordapp.net/external/tIgPTnB8uEw5SMsAOSmPw6oen8DWU3GikNxrIHYHKso/%3Fsize%3D2048/https/cdn.discordapp.com/banners/820361590826205215/7739392e460fa00c71c791fd556bbc0f.webp?format=webp&width=3360&height=1186)
+# Ruwin
 
-## 📊 ▸ Stats
+**Développeur JavaScript / Node.js, spécialisé dans les bots Discord** · Paris
 
-[![Github Views](https://visitcount.itsvg.in/api?id=Ruwin-dsc&label=Profile%20Views&color=11&icon=2&pretty=true)](https://discord.gg/3vrARysMt5) [![GitHub Followers](https://img.shields.io/github/followers/Ruwin-dsc?style=social)](https://discord.gg/Ns26dEmC2Y)
+Je conçois des bots Discord : modération, protection de serveurs, économie, logs et outils communautaires. Mon projet principal est **Legacy**, un bot multifonction de 266 commandes documentées.
 
-## 🌐 ▸ Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/xX4YfP5n4f) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com//ruwin_qqc) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@ruwinyt) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/ruwin2007yt) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@ruwin2007yt)
+## Projets
 
-## 🛠️ ▸ Compétences
+| Projet | Description | Technologies |
+| :-- | :-- | :-- |
+| [**Legacy**](https://github.com/Ruwin-dsc/Legacy-docs) | Bot Discord multifonction (code privé, documentation publique) | JavaScript |
+| [**CoinsBot V2**](https://github.com/Ruwin-dsc/CoinsBot-V2) | Système d'économie : monnaie, équipes et métiers. Réécriture d'un bot existant | discord.js, MySQL |
+| [**Better Protect**](https://github.com/Ruwin-dsc/Better-Protect-Remade) | Protection de serveurs Discord. Réécriture d'un bot existant | discord.js, MySQL |
+| [**LogsBot**](https://github.com/Ruwin-dsc/LogsBot) | Journalisation des messages, membres, salons, rôles et invitations | discord.js |
+| [**StatusBot**](https://github.com/Ruwin-dsc/statusbot) | Suivi de la disponibilité de plusieurs bots | discord.js |
+| [**whitehall**](https://www.npmjs.com/package/whitehall) | Package npm d'utilitaires pour bots Discord | Node.js |
 
-- **Langages**: JavaScript, Python, HTML, CSS, PHP, SQL
-- **Frameworks**: Node.js
-- **Outils**: Git, Docker, Visual Studio Code
+## Compétences
 
-## 📫 ▸ Me Contacter
+- **Langages** : JavaScript, Python, PHP, SQL, HTML, CSS
+- **Environnement** : Node.js, discord.js, MySQL
+- **Outils** : Git, Docker, Visual Studio Code
 
-- **Discord**: ruwinou
-- **Email**: ruwin2007yt@gmail.com
+## Contact
 
-## 🌐 ▸ Liens Utiles
-
-- **Serveur Discord**: [discord.gg/ruwinou](https://discord.gg/3vrARysMt5)
-
-Merci de visiter mon profil ! N'hésitez pas à explorer mes projets et à me contacter pour toute question ou collaboration. 🚀
-
----
+- **Email** : [ruwin2007yt@gmail.com](mailto:ruwin2007yt@gmail.com)
+- **Discord** : `ruwinou` · [serveur de support](https://discord.gg/Ns26dEmC2Y)
+- **Site** : [guns.lol/ruwinou](https://guns.lol/ruwinou)
