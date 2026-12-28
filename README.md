@@ -2,13 +2,12 @@
 
 **Développeur JavaScript / Node.js, spécialisé dans les bots Discord** · Paris
 
-Je conçois des bots Discord : modération, protection de serveurs, économie, logs et outils communautaires. Mon projet principal est **Legacy**, un bot multifonction de 266 commandes documentées.
+Je conçois des bots Discord : modération, protection de serveurs, économie, logs et outils communautaires.
 
 ## Projets
 
 | Projet | Description | Technologies |
 | :-- | :-- | :-- |
-| [**Legacy**](https://github.com/Ruwin-dsc/Legacy-docs) | Bot Discord multifonction (code privé, documentation publique) | JavaScript |
 | [**CoinsBot V2**](https://github.com/Ruwin-dsc/CoinsBot-V2) | Système d'économie : monnaie, équipes et métiers. Réécriture d'un bot existant | discord.js, MySQL |
 | [**Better Protect**](https://github.com/Ruwin-dsc/Better-Protect-Remade) | Protection de serveurs Discord. Réécriture d'un bot existant | discord.js, MySQL |
 | [**LogsBot**](https://github.com/Ruwin-dsc/LogsBot) | Journalisation des messages, membres, salons, rôles et invitations | discord.js |
